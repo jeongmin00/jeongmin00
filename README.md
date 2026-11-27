@@ -50,7 +50,7 @@
 
 | 프로젝트 | 기간 | 역할 | 핵심 |
 | :-- | :-- | :-- | :-- |
-| **무빙** · 이사 견적 중개 플랫폼<br/>[BE](https://github.com/12-sprint-part4-project/12-moving-team3-BE) · [FE](https://github.com/12-sprint-part4-project/12-moving-team3-FE) | 2026.07 – 08<br/>8인 팀 | 채팅 도메인 FE·BE 전담 | Socket.IO 실시간 채팅, OpenAI 임베딩 + pgvector 금칙어 클린봇, S3 첨부 정합성 |
+| **무빙** · 이사 견적 중개 플랫폼<br/>[BE](https://github.com/12-sprint-part4-project/12-moving-team3-BE) · [FE](https://github.com/12-sprint-part4-project/12-moving-team3-FE) · [필터 측정·개선](https://github.com/jeongmin00/12-moving-team3-BE/pull/1) | 2026.07 – 08<br/>8인 팀 | 채팅 도메인 FE·BE 전담 | Socket.IO 실시간 채팅, OpenAI 임베딩 + pgvector 금칙어 클린봇, S3 첨부 정합성 |
 | **최애의 포토** · 포토카드 거래 플랫폼<br/>[BE](https://github.com/5vengers/fs12-my-bias-photo-5vengers-be) · [FE](https://github.com/5vengers/fs12-my-bias-photo-5vengers-fe) | 2026.05 – 06<br/>5인 팀 | 인증·알림 FE·BE | JWT·Google OAuth, 토큰 교체 트랜잭션, SSE 실시간 알림 |
 | **View My Startup** · 스타트업 투자·비교 서비스<br/>[BE](https://github.com/Inherent-q/Codiet-FS12-Part2-Team1-View-My-Startup-BE) · [FE](https://github.com/Inherent-q/Codiet-FS12-Part2-Team1-View-My-Startup-FE) | 2026.04 | 투자·비교 현황 FE·BE | React·Vite 화면, Express·Prisma REST API, 정렬·페이지네이션, 스켈레톤 UI |
 | **ProLink** · 2024 간지톤<br/>[BE](https://github.com/2024GanzithonPYTHON/14_Ganzi_BackEnd) | 2024.11 | 백엔드 | Spring Boot · Spring Security · JPA |
